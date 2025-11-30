@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ### Team ACCQT: App for Trivia Generation
 
  ##### GOALS
@@ -30,19 +29,3 @@
 Install our application and use Vscode to run it.
 Run **Api.py / API File** and **ngrok http 500** on separate terminals after opening a terminal.
 
-
-
-=======
-# Trivia_App group 5 
-
-Team activity: Trivia Generator App
-objective
-Create a Python trivia app
-
--Displays Trivia questions and answers locally
--serves trivia questions via FLASK API & NGROK for other teams
--use object-oriented programming to manage questions
--can add trivia/questions locally or in the API
--Utizie GITHUB and Git functionalities
--proper documentation in the READMe.md
->>>>>>> 4706862f4df40affe61e14a9b00664c13a27e8fa
